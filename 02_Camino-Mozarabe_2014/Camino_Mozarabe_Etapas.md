@@ -484,18 +484,10 @@ Da der Weg ab Astorga durch die Berge führt (unter anderem vorbei am berühmten
 
 ---
 
-<details>
-<summary>  </summary>
-
-🇬🇧 🇪🇸 🇵🇹 🇩🇪 
-
-</details>
-
----
 
 ↪ [Caminhos-Mozarabe_Credencial-del-Peregrino](Caminhos-Mozarabe_Credencial-del-Peregrino.md)
 
-↪ [Readme](Jakobswege/02_Camino-Mozarabe_2014/Readme.md)
+↪ [Readme](../Readme.md)
 
 🔁 [Readme](https://github.com/GomesDeSa-JA/Jakobswege#)
 
@@ -505,10 +497,6 @@ Da der Weg ab Astorga durch die Berge führt (unter anderem vorbei am berühmten
 #### Obsidian-Link
 >*Internal links that don't work on GitHub*
 
-↪ [Readme](Jakobswege/Readme.md) 
-
-↪ [Os Caminhos](Os_Caminhos.md)
-
-↪ [Index](Index.md)
+↪ [Index](../../X-Projekte/Index.md)
 
  ...→

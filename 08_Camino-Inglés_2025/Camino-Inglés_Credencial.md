@@ -21,7 +21,7 @@
 
 ---
 
-↪ [Camino Inglés Etapas](Camino-Inglés_Etapas.md)
+↪ [Camino Inglés Etapas](Camino-Ingles_Etapas.md)
 
 🔁 [Readme](https://github.com/GomesDeSa-JA/Jakobswege#)
 
