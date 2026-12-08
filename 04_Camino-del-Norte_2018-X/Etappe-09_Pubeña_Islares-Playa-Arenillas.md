@@ -101,7 +101,6 @@ La gasolinera que se ve allá al fondo aún se remonta a una época en la que, a
 
 ![](media/20180517-193552_u_P.webp)
 
-
 🇵🇹 O Paul, um peregrino alemão, recomendou-me este parque de campismo.
 Não sei se se enquadra nas opções de alojamento mais económicas para peregrinos, mas para grupos é mais barato partilhar um quarto (apartamento estúdio).
 

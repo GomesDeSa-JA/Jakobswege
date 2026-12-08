@@ -36,7 +36,7 @@ Um es nicht zu vergessen, möchte ich einige Orte aufzählen, die mir in guter E
 - **2014 – „San Gil“ bei Galisteo:** Das Ehepaar, das die dortige Social-Bar betrieb, hat mir die beste _Francesinha_ aller Zeiten zubereitet. Diese Bar war ein wunderbarer Treffpunkt für die Einheimischen während der Siesta oder am Abend. Ich weiß noch genau, wie ich mein Bier und die Köstlichkeiten genossen habe.  
 
 **Das Volkshaus oder das Gemeindehaus ?** 
-- Pilger durften die Räumlichkeiten – vermutlich ein ehemaliges Bürgerhaus – zum Übernachten nutzen. Doch die Pilger vor mir hatten es so eilig, dass sie die Küche nicht so verlassen wie sie es vorgefunden haben . Ich verzichtete darauf, sie zu nutzen, und lief lieber 10 Kilometer weiter, um einen Kaffee zu trinken. 
+- *Pilger durften die Räumlichkeiten – vermutlich ein ehemaliges Bürgerhaus – zum Übernachten nutzen. Doch die Pilger vor mir hatten es so eilig, dass sie die Küche nicht so verlassen wie sie es vorgefunden haben . Ich verzichtete darauf, sie zu nutzen, und lief lieber 10 Kilometer weiter, um einen Kaffee zu trinken.* 
  
 Ich wünschte, ich könnte noch einmal nach San Gil  zurückkehren, um diese Spezialität in den Bar-Social  erneut zu genissen und die Stadt Galisteo zu besuchen, an der ich damals aus Zeitnot nur vorbeigelaufen bin.
 
@@ -55,7 +55,7 @@ Meinen ersten Jakobsweg bin ich 2012 gegangen; meine ersten Flüge und Hostels h
 <details>
 <summary>   </summary>
 
-Es gibt in der Soziologie, der Spieltheorie und der Systemwissenschaft ==keine einzelne, magische Prozentzahl, die für alle Gruppen gleichermaßen gilt==. Stattdessen hängt der Kipppunkt (der sogenannte _Tipping Point_) stark von der Struktur der Gruppe, der Art des Fehlverhaltens und der Reaktion der Mehrheit ab.
+Es gibt in der Soziologie, der Spieltheorie und der Systemwissenschaft keine einzelne, magische Prozentzahl, die für alle Gruppen gleichermaßen gilt. Stattdessen hängt der Kipppunkt (der sogenannte _Tipping Point_) stark von der Struktur der Gruppe, der Art des Fehlverhaltens und der Reaktion der Mehrheit ab.
 
 In der Forschung lassen sich jedoch erstaunlich präzise Schwellenwerte für verschiedene Kontexte finden:
 
@@ -351,6 +351,7 @@ However, research points to surprisingly precise thresholds across various conte
 </details>
 
 ---
+
 <details>
 <summary>🇪🇸 Albergue de Peregrinos de Colombres </summary>
 
@@ -406,6 +407,7 @@ Sin embargo, las investigaciones científicas revelan umbrales sorprendentemente
 </details>
 
 </details>
+
 ---
 
 ![](media/20180524-102245.jpg)

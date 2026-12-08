@@ -1,9 +1,8 @@
 
----
 ## Camino Francés 2012
 ![](media01/Chemin-Saint-Jacques.webp)
 
-### As Etapas:  Bayonne 🚆 Saint Jean Pied de Port →  
+### As Etapas:  Saint Jean Pied de Port  →   Santiago de Compostela
 **04 de Maio  –  06 de Junho 2012**
 
 ---

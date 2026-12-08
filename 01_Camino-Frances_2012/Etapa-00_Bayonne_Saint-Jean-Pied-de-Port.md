@@ -1,6 +1,6 @@
 ## Camino Francés  2012  
 
-### Etapa-00: Bayonne → Saint Jean Pied de Port (ca. 55 Km + ca. 2 Km)
+### Etapa-00: Bayonne 🚆  → Saint Jean Pied de Port (ca. 55 Km + ca. 2 Km)
 04 de Mai 2012
 
 <details>

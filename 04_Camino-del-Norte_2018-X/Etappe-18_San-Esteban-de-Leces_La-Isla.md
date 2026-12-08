@@ -30,7 +30,6 @@ Sim ele tinha toda a razão mas mesmo que eu saísse do Albergue ás tantas da m
 
 ![](media/20180526-082241.jpg)
 
-
 ![](media/20180526-082441.jpg)
 
 
@@ -83,7 +82,7 @@ It’s interesting to think about where we stop to take a photograph.
  **...→ Eines Tages mache ich hier weiter**
 
 <details>
-<summary>   </summary>
+<summary>🇩🇪 Gijón</summary>
 
 #### 🇩🇪 La Isla bei Colunga: 
 
@@ -108,7 +107,7 @@ Die Eltern hatten immer ein offenes Haus für die Freunde ihrer Kinder, und wir 
 
 ---
 <details>
-<summary>   </summary>
+<summary>🇵🇹 Gijón</summary>
 
 #### 🇵🇹 La Isla, perto de Colunga
 
@@ -133,7 +132,7 @@ Os pais tinham sempre a porta aberta para os amigos dos filhos, e ainda celebrá
 
 ---
 <details>
-<summary>   </summary>
+<summary>🇬🇧 Gijón </summary>
 #### 🇬🇧 La Isla near Colunga: 
 
 This is where I am going to interrupt my Camino del Norte, as due to other events, I no longer have enough time left to walk all the way to Santiago.
@@ -161,7 +160,8 @@ His parents always kept an open house for their children's friends, and we celeb
 
 ---
 <details>
-<summary>   </summary>
+<summary> 🇪🇸 Gijón </summary>
+
 #### 🇪🇸 La Isla, cerca de Colunga: 
 
 Aquí es donde voy a interrumpir mi Camino del Norte, ya que, debido a otros acontecimientos, no me queda tiempo para caminar hasta Santiago.

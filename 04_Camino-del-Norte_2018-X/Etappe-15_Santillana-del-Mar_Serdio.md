@@ -70,13 +70,14 @@ Serdio, Kantabrien
 ![](media/Albergue-de-Peregrinos-de-Serdio.webp)
 Albergue de Peregrinos
 
+⚠️
 - Städtische Herberge von Serdio
-- - Stand: September 2026: Vorübergehend geschlossen
+- - Stand: September 2026:  **Vorübergehend geschlossen**
 - Albergue Municipal de Serdio
-- - Situação em setembro de 2026: temporariamente encerrado
-- - Información de septiembre de 2026: Cerrado temporalmente
+- - Situação em setembro de 2026: **temporariamente encerrado**
+- - Información de septiembre de 2026: **Cerrado temporalmente**
 - Serdio Municipal Hostel
-- - As of September 2026: Temporarily closed
+- - As of September 2026: **Temporarily closed**
 
 ---
 

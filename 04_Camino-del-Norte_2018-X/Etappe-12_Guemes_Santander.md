@@ -205,7 +205,7 @@ Não domino nem o dialeto bávaro nem o suábio. Mas, pelo sotaque, diria intuit
 
 **Dois peregrinos espanhóis – pai e filho**
 
-Tinha encontrado os dois um ou dois dias antes, durante uma pausa, e voltei a vê-los em Santillana del Mar. Ali decidi ficar numa pensão, em vez de esperar pela abertura da albergaria de peregrinos.
+Tinha encontrado os dois um ou dois dias antes, durante uma pausa, e voltei a vê-los em Santillana del Mar. Ali decidi ficar numa pensão, em vez de esperar pela abertura da albergue de peregrinos.
 
 Expliquei-lhes que, naquele dia, terminaria ali a minha peregrinação para visitar as grutas de Altamira. Era uma das coisas que eu queria absolutamente levar comigo desta viagem.
 

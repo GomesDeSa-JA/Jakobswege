@@ -102,6 +102,7 @@ Este caminho vai de **Guriezo, passando por Lugarejos, em direção a Liendo e L
 >O que teria ele contado, se tivesse conseguido regressar a casa?
 </details>
 ---
+
 <details>
 <summary>🇪🇸 ¿Cómo era en aquella época</summary>
 #### «De camino a Laredo – con Álvaro Santamaría Wilson, 1805»
@@ -205,7 +206,8 @@ How many times have I wished that a companion like that would carry my backpack
 
 ![](media/20180518-153652.webp)
 
-- The Last Primeval Forest
+- 🇬🇧 The Last Primeval Forest  🇩🇪 Der letzte Urwald 
+- 🇵🇹 A Última Floresta Primitiva  🇪🇸 El último bosque primitivo
 
 ![](media/20180518-153712.webp)
 
@@ -243,6 +245,7 @@ Acompañó a los demás peregrinos durante un rato, luego se acercó a mí, pero
 
 ---
 He walked with the other pilgrims for a while, then came over to me, but when I told him that there was no garden at the end of the path from which he could watch the pilgrims passing by, he carried on and tried his luck elsewhere.
+
 ![](media/DSCF7102.webp)
 
 ![](media/20180518-160107.webp)

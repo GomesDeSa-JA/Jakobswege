@@ -1,4 +1,4 @@
-
+- [index](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Index.md)
 
 ---
 ## Camino del Norte 2015/2018
@@ -110,14 +110,21 @@ DD de MMMM de 20xx
 
 🔁 [ Os Caminhos](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Os_Caminhos.md)
 
+- [index](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Index.md)
 ---
 #### Obsidian-Link
->⚠️ *Internal links that don't work on GitHub*
+
+<details>
+<summary>⚠️Internal links that don't work on GitHub</summary>
+
+> ⚠️ *Internal links that don't work on GitHub*
 
 ↪ [Readme](Jakobswege/Readme.md) 
 
 ↪ [Os Caminhos](Os_Caminhos.md)
 
 ↪ [Index](Index.md)
+
+<details>
 
  ...→
