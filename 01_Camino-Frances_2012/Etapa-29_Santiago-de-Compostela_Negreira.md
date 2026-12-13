@@ -181,6 +181,8 @@ Mais tarde, Rafael contou-me que esse homem estava a atravessar uma crise conjug
 
 Rafael ficou contente por ele ter tomado essa decisão. Foi assim que acabámos por percorrer juntos toda aquela etapa e, por recomendação sua, pernoitámos no mesmo albergue.
 
+---
+
 ### A minha própria procura de distância
 
 Lembro-me de lhe ter contado que também eu estava perante uma decisão e que não sabia exatamente que caminho deveria seguir.
@@ -204,6 +206,8 @@ Mais tarde, arrependi-me. Embora a renúncia tivesse sido necessária, acabou po
 Por detrás dessa decisão estavam constrangimentos económicos, questões relacionadas com licenças e uma evolução tecnológica cada vez mais rápida, que acelerava a obsolescência das tecnologias existentes. Para mim, abdicar daquela semana foi um mal necessário para chegar a determinadas conclusões. Ainda assim, foi particularmente frustrante perceber que esse sacrifício não tinha conduzido ao resultado que desejava.
 
 A desilusão foi ainda maior porque sabia que teria de abdicar de uma peregrinação tranquila, vivida a um ritmo mais lento.
+
+---
 
 <details>
 <summary>Os antecedentes económicos e tecnológicos da decisão de 2012</summary>
@@ -334,7 +338,8 @@ Cuando llegó el momento, el otro peregrino lo llamó por teléfono. Le explicó
 
 Más tarde, Rafael me contó que aquel hombre estaba atravesando una crisis matrimonial y que había emprendido el Camino de Santiago para tomar distancia, reflexionar y volver a encontrarse consigo mismo.
 
-Rafael se alegró de que su compañero hubiera tomado aquella decisión. Así fue como él y yo terminamos recorriendo juntos toda la etapa y, por recomendación suya, pasamos la noche en el mismo albergue.mais
+Rafael se alegró de que su compañero hubiera tomado aquella decisión. Así fue como él y yo terminamos recorriendo juntos toda la etapa y, por recomendación suya, pasamos la noche en el mismo albergue. 
+
 
 #### Mi propia búsqueda de distancia
 

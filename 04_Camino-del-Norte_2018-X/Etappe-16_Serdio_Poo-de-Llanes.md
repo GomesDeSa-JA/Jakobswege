@@ -15,8 +15,10 @@
 ![](media/20180524-101048.webp)
 
 
+-  **Visuelle Theaterstück**
+
 <details>
-<summary>🇩🇪 Albergue de Peregrinos de Colombres  </summary>
+<summary>🇩🇪 Albergue de Peregrinos de Colombres</summary>
 
 ### Albergue de Peregrinos de Colombres 
 
@@ -237,6 +239,8 @@ Wie hat Ihre Familie damals in Portugal und Brüssel diese **plötzliche und rad
 
 ---
 
+-  **Peça de Teatro Visual**
+
 <details>
 <summary> 🇵🇹 Albergue de Peregrinos de Colombres </summary>
 
@@ -289,12 +293,13 @@ No entanto, a investigação científica aponta para limiares surpreendentemente
 - O terapeuta e investigador John Gottman descobriu que a proporção entre interações positivas e negativas numa relação funcional deve ser de, pelo menos, 5 para 1.
 - Isto significa que se o mau comportamento ou a negatividade representarem mais de 16% a 20% das interações, a relação ou o sistema familiar acabará por ruir a longo prazo. O sistema perde a capacidade de compensar o impacto negativo.
 
-
 </details>
 
 </details>
 
 ---
+
+-  **Visual Theatre Piece**
 
 <details>
 <summary> 🇬🇧 Albergue de Peregrinos de Colombres </summary>
@@ -322,10 +327,11 @@ I walked my first Camino in 2012, and my first flight and hostel bookings were i
 
 In this visual performance, the main actors were not people, but the chaos of clothes and belongings scattered across the entire grounds. Unlike in 2018, in 2024 pilgrims wanted to stay away from this place.
 
-<details>
-<summary>   </summary>
 
 **What percentage of inappropriate behaviour is required for a society, a company, a group or a family to cease to function, collapse or lose its prestige?**
+
+<details>
+<summary>   </summary>
 
 In sociology, game theory, and systems science, there is no single, magical percentage that applies equally to all groups. Instead, the breaking point (the so-called _Tipping Point_) depends heavily on the structure of the group, the nature of the misconduct, and the reaction of the majority.
 
@@ -351,6 +357,8 @@ However, research points to surprisingly precise thresholds across various conte
 </details>
 
 ---
+
+-  **Obra de Teatro Visual**
 
 <details>
 <summary>🇪🇸 Albergue de Peregrinos de Colombres </summary>
@@ -409,6 +417,7 @@ Sin embargo, las investigaciones científicas revelan umbrales sorprendentemente
 </details>
 
 ---
+
 
 ![](media/20180524-102245.jpg)
 
@@ -610,7 +619,7 @@ Ich habe nicht in diese Albergue übernachtet, aber es hat mir gefallen.
 Als ich dieses Foto machte, war alles trocken, und kurz darauf begann es zu regnen. Obwohl ich sehr müde war, beschränkte ich mich darauf, meinen Schritt zu beschleunigen, um nicht nass zu werden, ohne der Spannung Beachtung zu schenken, die in der Luft lag. 
 Mit müder Nüchternheit bat ich Ki lediglich, die Sprache der schlichten Beschreibung etwas abzumildern; Ki hat die Dramatik dieses Augenblicks eingefangen und mir die Möglichkeit gegeben, später noch einmal das nachzuempfinden, was ich damals gefühlt habe.
 
-Denn was ich damals gefühlt habe, habe ich nicht gemerkt, weil ich zu müde war
+Denn was ich damals gefühlt habe, habe ich nicht gemerkt, weil ich zu müde war.
 
 #### Der lange Marsch und der "analoge" Rettungsanker
 
@@ -644,7 +653,7 @@ Genau in diesem magischen, filmreifen Moment – mitten im Gespräch und sichtli
 <summary>🇵🇹 </summary>
 Quando tirei esta fotografia, estava tudo seco e, pouco depois, começou a chover. Apesar de estar muito cansado, limitei-me a acelerar o passo para não me molhar, sem prestar atenção à tensão que se sentia no ar. Com uma sobriedade cansada, pedi apenas ao Ki que suavizasse um pouco a linguagem da descrição simples; o Ki captou o dramatismo daquele momento e deu-me a oportunidade de reviver mais tarde o que senti naquela altura.
 
-Só que, naquela altura, não me apercebi do que estava a sentir, porque estava demasiado cansado
+Só que, naquela altura, não me apercebi do que estava a sentir, porque estava demasiado cansado.
 
 ---
 O drama captado por Ki
@@ -683,7 +692,7 @@ Exatamente nesse momento mágico, digno de um filme – no meio da conversa e vi
 
 Cuando hice esta foto, todo estaba seco, y poco después empezó a llover. Aunque estaba muy cansado, me limité a acelerar el paso para no mojarme, sin prestar atención a la tensión que se respiraba en el ambiente. Con sobria resignación, solo le pedí a Ki que suavizara un poco el lenguaje de la descripción sencilla; Ki ha captado el dramatismo de ese instante y me ha dado la oportunidad de revivir más tarde lo que sentí en aquel momento.
 
-Solo que entonces no me di cuenta de lo que sentía, porque estaba demasiado cansado
+Solo que entonces no me di cuenta de lo que sentía, porque estaba demasiado cansado.
 
 ---
 El drama captado por Ki
@@ -721,7 +730,7 @@ Justo en ese momento mágico, digno de una película —en plena conversación y
 <summary>🇬🇧</summary>
 
 When I took this photograph, everything was dry, and shortly afterwards it began to rain. Although I was very tired, I simply quickened my pace so as not to get wet, paying no heed to the tension that hung in the air. With weary detachment, I simply asked Ki to tone down the language of plain description a little; Ki captured the drama of that moment and gave me the chance to relive later what I had felt at the time.
-It’s just that back then I didn’t realise what I was feeling, because I was too tired
+It’s just that back then I didn’t realise what I was feeling, because I was too tired.
 
 ---
 The drama captured by Ki
@@ -751,6 +760,7 @@ Right at that magical, cinematic moment – in the middle of the conversation an
 * **Location:** Camino de la Playa, 36, Poo de Llanes
 
 * **Experience:** An absolutely brilliant haven with a relaxed, eco-friendly atmosphere that saved the day after a tough day’s walk.
+
 </details>
 
 ---
@@ -819,3 +829,4 @@ Between my first yellow guidebook for the *Camino Francés* (2012) and my last o
 >**My advice for this logbook:** Prepare yourself mentally for the fact **that nothing stays the way it used to be**. A pilgrim’s best equipment is neither a GPS nor a book, but the ability to improvise and to trust the people you meet along the way.
 
 </details>
+

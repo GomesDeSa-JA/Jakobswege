@@ -711,26 +711,213 @@ Tal como no Caminho de Santiago.
 </details>
 
 ---
-🇩🇪 Noch unterwegs war das erste Thema die Hilfsbereitschaft der Menschen auf dem Weg, aber zu diesem Thema würde ich gerne ein ganzes Buch schreiben. Wer weiß, vielleicht habe ich ja noch genug Energie und Zeit, um damit anzufangen.
+- [Foto: Lavrar a terra](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/202205-202506_O-Processo/20220512-16_Idanha-a-Nova.md)
 
-**Auf den Satz „Ich hatte mich verlaufen, und ein älterer Herr nahm mich in seinem Auto mit und brachte mich auf den richtigen Weg“ folgte eine kleine philosophische Betrachtung.**
-
----
-🇵🇹 Ainda durante a caminhada, o primeiro tema foi a boa vontade das pessoas  ajudar ao longo do caminho, mas sobre este tema gostaria de escrever um livro inteiro. Quem sabe, talvez ainda tenha energia e tempo suficientes para começar.
-
-**À frase «Perdi-me e um senhor idoso deu-me boleia no seu carro e levou-me ao caminho certo» seguiu-se uma pequena reflexão filosófica.**
+- [O "Tio"Agostinho: Eu vivi e fui testemunha deste mundo](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
 ---
-🇪🇸 Mientras aún estaba de camino, el primer tema fue la buena disposición de la gente a ayudar, pero sobre este tema me gustaría escribir un libro entero. Quién sabe, quizá aún me quede suficiente energía y tiempo para ponerme con ello.
+### 🇩🇪  Begegnungen auf dem Camino del Norte 2018
 
-**A la frase «Me había perdido y un señor mayor me llevó en su coche y me indicó el camino correcto» le siguió una pequeña reflexión filosófica.**
+Noch während des Wanderns drehte sich das erste Gesprächsthema zwischen Heinz – seinen Namen weiß ich nicht mehr genau, aber ich glaube, er hieß Heinz und stammte aus Süddeutschland – und mir um die Hilfsbereitschaft der Menschen, denen man entlang des Weges begegnet. Über dieses Thema könnte ich allerdings ein ganzes Buch schreiben. Wer weiß, vielleicht habe ich ja noch genügend Zeit und Energie, um eines Tages damit anzufangen.
+
+
+**Auf seine Bemerkung: „Ich hatte mich verlaufen. Da hielt ein älterer Herr an, bot mir an, mich mit seinem Auto mitzunehmen, und brachte mich zurück auf den richtigen Weg“, folgte eine kurze philosophische Betrachtung.**
+
+Ich nannte Heinz ein Beispiel aus meinem eigenen Leben und sagte ihm, dass er diese Hilfe vermutlich nur deshalb erhalten hatte, weil er allein unterwegs gewesen war und der ältere Herr noch zwei oder drei freie Plätze in seinem Auto gehabt hatte.
+
+Doch was wäre passiert, wenn dieser Mann auf eine Gruppe von sechs oder sieben Menschen gestoßen wäre, die sich ebenfalls verlaufen hatten?
 
 ---
-🇬🇧 Whilst I was still on the road, the first topic was how helpful people were along the way, but I’d love to write a whole book on that subject. Who knows, perhaps I’ll still have enough energy and time to get started on it.
+#### Momente einer anderen Etappe auf dem Camino Francés 2012
 
-**The sentence ‘I’d got lost, and an elderly gentleman gave me a lift in his car and put me back on the right track’ was followed by a brief philosophical reflection.**
+_Gespräche über den Jakobsweg und Gedanken zu anderen Themen mit Rafael, einem ehemaligen Angehörigen der Guardia Civil, der inzwischen im Ruhestand war._
+
+#### Eine zufällige Begegnung
+
+Es war eine von vielen zufälligen Begegnungen, die ich im Laufe meiner Jakobswege erlebt habe.
+
+Rafael gehörte nicht zu den **„Schatten“**, denen wir unterwegs immer wieder begegneten. Wo er seine Reise begonnen hatte, weiß ich ebenfalls nicht mehr, obwohl ich mir ziemlich sicher bin, dass er es mir erzählt hatte.
+
+Während dieser Etappe begannen wir, über den Jakobsweg nachzudenken: über die außergewöhnliche Hilfsbereitschaft, die wir von den Hospitaleros und den Menschen erfahren hatten, denen wir unterwegs begegneten, aber auch über jene Pilger, die für uns weit mehr waren als bloße Schatten, denen man aus Gewohnheit ein „Buen Camino“ zurief. Wir sprachen darüber, was Menschen dazu bewegt, sich auf eine solche Reise zu begeben.
+
+#### Zwei Pilger, zwei Wege
+
+Im Laufe unseres Gesprächs erzählte mir Rafael, dass er mit einem anderen spanischen Pilger vereinbart hatte, gemeinsam bis nach Finisterre zu wandern. Einen Teil des bisherigen Weges hatten sie bereits zusammen zurückgelegt.
+
+Als der Zeitpunkt gekommen war, rief ihn der andere Pilger an. Er erklärte ihm, dass sein nächstes Ziel nicht mehr Finisterre sein würde, sondern die Rückkehr nach Hause, zu seiner Frau und seinen Kindern. Er entschuldigte sich dafür, dass er die gemeinsame Verabredung nicht einhalten konnte.
+
+Später erzählte mir Rafael, dass dieser Mann gerade eine Ehekrise durchlebte und sich auf den Jakobsweg begeben hatte, um etwas Abstand zu gewinnen, nachzudenken und wieder zu sich selbst zu finden.
+
+Rafael freute sich darüber, dass der Mann diese Entscheidung getroffen hatte. So kam es, dass wir beide schließlich die gesamte Etappe gemeinsam zurücklegten und auf seine Empfehlung hin auch im selben Pilgerherberge übernachteten.
 
 ---
+#### Die Grenzen der Hilfsbereitschaft
+
+Im Laufe unseres Gesprächs lobten wir die Hilfsbereitschaft und Großzügigkeit der Menschen, die uns auf dem Jakobsweg unterstützt hatten. Allerdings fügte ich hinzu, dass ich die Dinge nicht ganz so uneingeschränkt betrachtete.
+
+Dabei erinnerte ich mich an die Worte meines Großvaters, der mir aus seiner eigenen Lebenserfahrung einmal gesagt hatte, dass jemand, der hilft, nicht immer in der Lage ist, seine Hilfe fortzusetzen, während jemand, der Hilfe benötigt, oft immer wieder darauf angewiesen ist.
+
+Auf dem Jakobsweg ist die Situation allerdings etwas anders. Die meisten Pilger benötigen lediglich gelegentlich eine kleine Unterstützung. Und selbst jemand, der stets mit offenem Herzen zur Hilfe bereit ist, kann nicht jedem Menschen zu jeder Zeit und ein Leben lang unbegrenzt zur Seite stehen.
+
+Daraufhin sagte Rafael zu mir: „Dein Großvater war ein weiser Mann.“
+
+Ja, das war er. Aber diese Weisheit war ihm nicht einfach in den Schoß gefallen. Das Leben selbst hatte sie ihm abverlangt. Und trotz all seiner Weisheit war auch er nicht vor sämtlichen Widrigkeiten des Lebens gefeit.
+
+Vielleicht liegt gerade darin eine der schwierigsten Erkenntnisse des Lebens: **Weisheit schützt uns nicht vor allen Widrigkeiten, aber sie kann uns helfen, ihnen mit mehr Verständnis, Bescheidenheit und Menschlichkeit zu begegnen.**
+
+---
+---
+### 🇵🇹 Encontros no Caminho do Norte 2018
+
+Ainda durante a caminhada, o primeiro tema de conversa entre o Heinz — não me lembro bem do nome dele, mas acho que se chamava Heinz, do sul da Alemanha — e eu foi sobre a boa disposição das pessoas em ajudar ao longo do caminho, embora sobre este tema eu gostasse de escrever um livro inteiro. Quem sabe, talvez ainda tenha energia e tempo suficientes para começar.
+
+**À frase dele  «Perdi-me e um senhor idoso, parou e  deu-me boleia no seu carro e levou-me ao caminho certo» seguiu-se uma pequena reflexão filosófica.**
+
+Dei ao Heinz um exemplo da minha própria vida e disse-lhe que provavelmente só tinha recebido aquela ajuda porque viajava sozinho e o senhor idoso ainda tinha dois ou três lugares livres no carro.
+
+**Mas o que teria acontecido se aquele Senhor  se tivesse deparado com um grupo de seis ou sete pessoas que também se tinham perdido?**
+
+---
+###  Momentos de outra etapa no Caminho Francês 2012
+
+ _Conversas sobre o Caminho de Santiago e reflexões sobre outros temas com Rafael, um antigo membro da Guardia Civil, já reformado._
+
+#### Um encontro casual
+
+Foi um dos muitos encontros fortuitos que vivi ao longo dos meus caminhos.
+
+Rafael não fazia parte das **«sombras»** com que nos cruzávamos repetidamente ao longo do percurso. Também já não me lembro de onde tinha começado a sua viagem, embora esteja quase certo de que me contou.
+
+Durante esta etapa, começámos a refletir sobre o Caminho: sobre a extraordinária ajuda que tínhamos recebido dos hospitaleros e das pessoas que encontrávamos pelo caminho, mas também sobre os peregrinos que, para nós, eram muito mais do que simples sombras a quem desejávamos um «Buen Camino» por hábito. Falámos sobre as razões que levam as pessoas a partir nesta viagem.
+#### Dois peregrinos, dois caminhos
+
+Durante a conversa, Rafael contou-me que tinha combinado com outro peregrino espanhol percorrerem juntos o caminho até Finisterra. Já tinham caminhado juntos durante uma parte anterior do percurso.
+
+Quando chegou o momento, o outro peregrino telefonou-lhe. Explicou que a sua próxima etapa já não seria até Finisterra, mas sim o regresso a casa, para junto da mulher e dos filhos. Pediu-lhe desculpa por não poder cumprir o combinado.
+
+Mais tarde, Rafael contou-me que esse homem estava a atravessar uma crise conjugal e que tinha feito o Caminho de Santiago para ganhar alguma distância, refletir e voltar a encontrar-se consigo próprio.
+
+Rafael ficou contente por ele ter tomado essa decisão. Foi assim que acabámos por percorrer juntos toda aquela etapa e, por recomendação sua, pernoitámos no mesmo albergue.
+
+#### Os limites da disponibilidade para ajudar
+
+Ao longo da nossa conversa, elogiámos a disponibilidade e a generosidade das pessoas que nos tinham ajudado no Caminho. Contudo, acrescentei que não via as coisas de uma forma tão absoluta.
+
+Lembrei-me então das palavras do meu avô, que, com base na sua própria experiência de vida, me tinha dito que quem ajuda nem sempre pode continuar a ajudar, enquanto quem precisa de ajuda muitas vezes continua a precisar dela, uma e outra vez.
+
+No Caminho de Santiago, porém, a situação é diferente. A maioria dos peregrinos precisa apenas de pequenas ajudas ocasionais. E mesmo quem está sempre disposto a ajudar, de coração aberto, não pode oferecer a todos, em todos os momentos e durante toda a vida, um apoio ilimitado.
+
+Foi então que Rafael me disse: «O teu avô era um homem sábio.»
+
+Sim, era. Mas essa sabedoria não lhe tinha sido simplesmente oferecida. A própria vida tinha-lha exigido. E, apesar de toda a sua sabedoria, nem ele conseguira proteger-se de todas as adversidades da vida.
+
+Talvez resida aí uma das lições mais difíceis da existência: **a sabedoria não nos protege de todas as adversidades, mas pode ajudar-nos a enfrentá-las com maior compreensão, humildade e humanidade.**
+
+---
+---
+### 🇪🇸 Encuentros en el Camino del Norte 2018
+
+Todavía durante la caminata, el primer tema de conversación entre Heinz —ya no recuerdo bien su nombre, pero creo que se llamaba Heinz y era del sur de Alemania— y yo fue la disposición de la gente a ayudar a lo largo del Camino. 
+
+
+Sobre este tema, por cierto, podría escribir todo un libro. Quién sabe, quizá todavía tenga tiempo y energía suficientes para ponerme a ello algún día.
+
+**A su comentario: «Me perdí. Un señor mayor se detuvo, se ofreció a llevarme en su coche y me dejó de nuevo en el camino correcto», le siguió una breve reflexión filosófica.**
+
+Le puse a Heinz un ejemplo de mi propia vida y le dije que probablemente solo había recibido aquella ayuda porque viajaba solo y el señor mayor todavía tenía dos o tres asientos libres en el coche.
+
+**Pero ¿qué habría pasado si aquel hombre se hubiera encontrado con un grupo de seis o siete personas que también se habían perdido?**
+
+---
+### Momentos de otra etapa en el Camino Francés 2012
+
+_Conversaciones sobre el Camino de Santiago y reflexiones sobre otros temas con Rafael, antiguo miembro de la Guardia Civil, ya jubilado._
+
+#### Un encuentro casual
+
+Fue uno de los muchos encuentros fortuitos que he vivido a lo largo de mis Caminos.
+
+Rafael no formaba parte de las **«sombras»** con las que nos cruzábamos repetidamente a lo largo del recorrido. Tampoco recuerdo ya dónde había comenzado su viaje, aunque estoy casi seguro de que me lo contó.
+
+Durante aquella etapa empezamos a reflexionar sobre el Camino: sobre la extraordinaria disposición a ayudar que habíamos encontrado en los hospitaleros y en las personas con las que nos cruzábamos, pero también sobre los peregrinos que, para nosotros, eran mucho más que simples sombras a las que deseábamos un «Buen Camino» por costumbre. Hablamos de las razones que llevan a las personas a emprender este viaje.
+
+#### Dos peregrinos, dos caminos
+
+Durante la conversación, Rafael me contó que había acordado con otro peregrino español recorrer juntos el camino hasta Finisterre. Ya habían compartido una parte anterior del recorrido.
+
+Cuando llegó el momento, el otro peregrino lo llamó por teléfono. Le explicó que su siguiente etapa ya no sería hasta Finisterre, sino el regreso a casa, junto a su mujer y sus hijos. Le pidió disculpas por no poder cumplir lo acordado.
+
+Más tarde, Rafael me contó que aquel hombre estaba atravesando una crisis matrimonial y que había emprendido el Camino de Santiago para tomar cierta distancia, reflexionar y volver a encontrarse consigo mismo.
+
+Rafael se alegró de que hubiera tomado aquella decisión. Así fue como terminamos recorriendo juntos toda aquella etapa y, por recomendación suya, pasamos la noche en el mismo albergue.
+
+#### Los límites de la disposición a ayudar
+
+A lo largo de nuestra conversación, elogiamos la disposición y la generosidad de las personas que nos habían ayudado en el Camino. Sin embargo, añadí que yo no veía las cosas de una manera tan absoluta.
+
+Entonces recordé las palabras de mi abuelo, quien, basándose en su propia experiencia de vida, me había dicho que quien ayuda no siempre puede seguir haciéndolo, mientras que quien necesita ayuda muchas veces sigue necesitándola una y otra vez.
+
+En el Camino de Santiago, sin embargo, la situación es algo diferente. La mayoría de los peregrinos solo necesita pequeñas ayudas ocasionales. E incluso alguien que siempre está dispuesto a ayudar de corazón y con los brazos abiertos no puede ofrecer a todo el mundo, en cualquier momento y durante toda la vida, un apoyo ilimitado.
+
+Fue entonces cuando Rafael me dijo: «Tu abuelo era un hombre sabio».
+
+Sí, lo era. Pero aquella sabiduría no le había llegado sin más. La propia vida se la había exigido. Y, a pesar de toda su sabiduría, tampoco él había conseguido protegerse de todas las adversidades de la vida.
+
+Quizá ahí resida una de las lecciones más difíciles de la existencia: **la sabiduría no nos protege de todas las adversidades, pero puede ayudarnos a afrontarlas con mayor comprensión, humildad y humanidad.**
+
+---
+---
+### 🇬🇧  Encounters on the Camino del Norte 2018
+
+Whilst I was still on the road, the first topic was how helpful people were along the way, but I’d love to write a whole book on that subject. Who knows, perhaps I’ll still have enough energy and time to get started on it.While we were still walking, the first topic of conversation between Heinz — I can no longer remember his name for certain, but I think it was Heinz, from southern Germany — and me was the willingness of people to help others along the Way. In fact, I could write an entire book about this subject. Who knows, perhaps I still have enough time and energy to make a start one day.
+
+
+**His remark — “I got lost. An elderly gentleman stopped, offered me a lift in his car and took me back to the right path” — was followed by a brief philosophical reflection.**
+
+I gave Heinz an example from my own life and told him that he had probably received that help only because he was travelling alone and the elderly gentleman still had two or three spare seats in his car.
+
+But what would have happened if the man had come across a group of six or seven people who had also lost their way?
+
+---
+### Moments from another stage of the Camino Francés 2012
+
+_Conversations about the Camino de Santiago and reflections on other subjects with Rafael, a retired former member of the Spanish Guardia Civil._
+
+#### A chance encounter
+
+It was one of the many chance encounters I have experienced along my various Caminos.
+
+Rafael was not one of the **“shadows”** we repeatedly passed along the route. I can no longer remember where he had started his journey either, although I am almost certain he told me.
+
+During that stage, we began reflecting on the Camino: on the extraordinary willingness to help that we had encountered among hospitaleros and the people we met along the way, but also on the pilgrims who, to us, were much more than mere shadows to whom we routinely wished a “Buen Camino”. We talked about the reasons that lead people to set out on this journey.
+
+#### Two pilgrims, two paths
+
+During our conversation, Rafael told me that he had arranged to walk all the way to Finisterre with another Spanish pilgrim. They had already walked part of the route together.
+
+When the time came, the other pilgrim called him. He explained that his next stage would no longer take him to Finisterre, but back home, to his wife and children. He apologised for being unable to keep their agreement.
+
+Later, Rafael told me that the man was going through a marital crisis and had undertaken the Camino de Santiago to gain some distance, reflect on things and rediscover himself.
+
+Rafael was glad that he had made that decision. And so it happened that the two of us ended up walking the entire stage together and, on his recommendation, stayed overnight at the same albergue.
+
+#### The limits of our willingness to help
+
+During our conversation, we praised the willingness and generosity of the people who had helped us along the Camino. However, I added that I did not see things in quite such absolute terms.
+
+I was reminded of something my grandfather had once told me, drawing on his own life experience: those who help others cannot always keep doing so, whereas those who need help often continue to need it, time and time again.
+
+On the Camino de Santiago, however, the situation is somewhat different. Most pilgrims only need a little help from time to time. And even someone who is always willing to help with an open heart cannot offer unlimited support to everyone, at every moment and throughout their entire lives.
+
+That was when Rafael said to me: “Your grandfather was a wise man.”
+
+Yes, he was. But that wisdom had not simply been handed to him. Life itself had demanded it of him. And despite all his wisdom, he had not been able to shield himself from every hardship life had in store.
+
+Perhaps that is one of life's most difficult lessons: **wisdom does not protect us from every adversity, but it can help us face them with greater understanding, humility and humanity.**
+
+---
+
+
 ![](20180513-FinePix-JZ300.jpg)
 Elexalde = „Kirchendorf“
 

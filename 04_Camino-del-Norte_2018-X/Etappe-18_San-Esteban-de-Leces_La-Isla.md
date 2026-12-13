@@ -32,7 +32,6 @@ Sim ele tinha toda a razão mas mesmo que eu saísse do Albergue ás tantas da m
 
 ![](media/20180526-082441.jpg)
 
-
 ![](media/20180526-082505.jpg)
 
 ![](media/20180526-082600.webp)
@@ -60,6 +59,12 @@ Sim ele tinha toda a razão mas mesmo que eu saísse do Albergue ás tantas da m
 ![](media/20180526-145924.jpg)
 
 It’s interesting to think about where we stop to take a photograph.
+
+Es ist interessant, darüber nachzudenken, wo wir anhalten, um ein Foto zu machen.
+
+É interessante pensar nos momentos em que paramos para tirar uma fotografia.
+
+Es interesante pensar en los momentos en los que nos detenemos para hacer una foto.
 
 ---
 

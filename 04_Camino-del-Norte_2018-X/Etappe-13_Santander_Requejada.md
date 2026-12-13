@@ -7,9 +7,7 @@
 
 ![](media/20180521-083547.jpg)
 
-
 ![](media/20180521-110602.jpg)
-
 
 ![](media/20180522Puente-Ferroviario-sobre-el-rio-Pas.webp)
 [Foto link](https://redpatrimonioindustrialcantabria.org/portfolio-item/puente-de-feve-sobre-el-rio-pas/)
@@ -92,6 +90,8 @@ I estimated the distances between the trains from a distance and then waited unt
 - Danger when walking along tracks: Walking too close to the tracks is extremely dangerous. The initial pressure wave from the nose of the train can knock you off balance. Immediately after, the powerful suction can pull you under or into the moving train. Additionally, the turbulent airflow can kick up ballast stones (gravel), which can cause severe injuries.
 </details>
 
+[Bernoulli-Effekt](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Bernoulli-Effekt.md)
+
 ![](media/20180521-122305..webp)
 
 <details>
@@ -128,9 +128,7 @@ I estimated the distances between the trains from a distance and then waited unt
 
 </details>
 
-
 ![](media/20260916_124955.webp)
-
 
 <details>
 <summary>🇩🇪  was das wohl für seltsame Bräuche sein mochten   </summary>
