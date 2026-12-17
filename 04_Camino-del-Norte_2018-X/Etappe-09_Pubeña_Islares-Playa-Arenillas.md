@@ -108,6 +108,8 @@ Não sei se se enquadra nas opções de alojamento mais económicas para peregri
 
 Acho que apanhar um avião e atravessar oceanos para ver um macaquinho na selva é muito mais interessante do que ter uma reserva de safári mesmo à porta de casa.
 
+- [**Os bons velhos lobos maus**](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
+
 ---
 🇩🇪 Paul, ein deutscher Pilger, hat mir diesen Campingplatz empfohlen.
 Ich weiß nicht, ob er zu den günstigen Unterkünften für Pilger gehört, aber für Gruppen ist es günstiger, sich ein Zimmer (Studio-Apartment) zu teilen.
@@ -115,6 +117,8 @@ Ich weiß nicht, ob er zu den günstigen Unterkünften für Pilger gehört, aber
 - **In der „Bar“ nebenan:** Ein Bier und botanische Fragen (siehe Foto der Pflanze in Portomarín und Fotos vom Caravaggio-Weg vor dem „tausendjährigen Baum“). Ich hatte ein Foto, aber erst in Brasilien erfuhr ich, dass es sich um eine „Flaschenputzerin“ handelte, und nicht zu vergessen die Frage der in freier Wildbahn lebenden „Wölfe“, deren Lebensräume wir alle verteidigen und respektieren wollen – aber nur, solange sie weit weg von uns sind.
 
 Ich finde, ins Flugzeug zu steigen und Ozeane zu überqueren, um ein Äffchen im Dschungel zu sehen, ist viel interessanter, als ein Safari-Gelände direkt vor der Haustür zu haben.
+
+- [ **Die guten alten bösen Wölfe** ](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
 
 ---
 🇬🇧 Paul, a German pilgrim, recommended this campsite to me.
@@ -124,6 +128,8 @@ I’m not sure if it counts as one of the cheaper options for pilgrims, but for 
 
 I think getting on a plane and crossing oceans to see a little monkey in the jungle is far more interesting than having a safari park right on your doorstep.
 
+- [**The Good Old Bad Wolves**](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
+
 ----
 🇪🇸 Paul, un peregrino alemán, me recomendó este camping.
 No sé si se cuenta entre los alojamientos más económicos para peregrinos, pero para los grupos resulta más barato compartir una habitación (apartamento tipo estudio).
@@ -131,6 +137,10 @@ No sé si se cuenta entre los alojamientos más económicos para peregrinos, per
 - **En el «bar» de al lado:** una cerveza y preguntas sobre botánica (véase la foto de la planta en Portomarín y las fotos de la ruta de Caravaggio antes de la «árbol milenario»). Tenía una foto, pero no fue hasta llegar a Brasil cuando supe que se trataba de una «limpiadora de botellas», sin olvidar la cuestión de los «lobos» que viven en libertad, cuyos hábitats todos queremos defender y respetar… pero solo mientras estén lejos de nosotros.
 
 Creo que subirse a un avión y cruzar océanos para ver un monito en la selva es mucho más interesante que tener un parque de safaris justo al lado de casa.
+
+
+- [**Los buenos y viejos lobos malos**](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
+
 
 ---
 
